@@ -92,6 +92,7 @@ DSA Problem of LeetCode
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -109,6 +110,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -148,4 +150,8 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0509-fibonacci-number) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
