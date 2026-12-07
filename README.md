@@ -79,12 +79,14 @@ DSA Problem of LeetCode
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 ## String
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
+| [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
