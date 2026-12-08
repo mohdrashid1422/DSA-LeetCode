@@ -38,6 +38,7 @@ DSA Problem of LeetCode
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mohdrashid1422/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -60,6 +61,7 @@ DSA Problem of LeetCode
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
@@ -86,6 +88,7 @@ DSA Problem of LeetCode
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
