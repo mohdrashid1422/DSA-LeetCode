@@ -39,6 +39,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
+| [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mohdrashid1422/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -92,6 +93,7 @@ DSA Problem of LeetCode
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0680-valid-palindrome-ii) |
@@ -121,6 +123,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0078-subsets](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
+| [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 ## Greedy
 |  |
 | ------- |
@@ -130,6 +133,7 @@ DSA Problem of LeetCode
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
