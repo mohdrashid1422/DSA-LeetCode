@@ -93,6 +93,7 @@ DSA Problem of LeetCode
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -111,6 +112,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -154,4 +156,5 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
