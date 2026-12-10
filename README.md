@@ -31,6 +31,7 @@ DSA Problem of LeetCode
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
+| [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -190,4 +191,5 @@ DSA Problem of LeetCode
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
+| [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
 <!---LeetCode Topics End-->
