@@ -62,6 +62,7 @@ DSA Problem of LeetCode
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0066-plus-one) |
