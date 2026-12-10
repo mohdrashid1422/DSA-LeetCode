@@ -24,6 +24,7 @@ DSA Problem of LeetCode
 | [0852-peak-index-in-a-mountain-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0860-lemonade-change) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohdrashid1422/DSA-/tree/master/1991-find-the-middle-index-in-array) |
@@ -44,6 +45,7 @@ DSA Problem of LeetCode
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mohdrashid1422/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1394-find-lucky-integer-in-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
@@ -180,5 +182,6 @@ DSA Problem of LeetCode
 ## Counting
 |  |
 | ------- |
+| [1394-find-lucky-integer-in-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 <!---LeetCode Topics End-->
