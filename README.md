@@ -84,6 +84,7 @@ DSA Problem of LeetCode
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
@@ -91,6 +92,7 @@ DSA Problem of LeetCode
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
@@ -105,6 +107,7 @@ DSA Problem of LeetCode
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0509-fibonacci-number) |
 ## Backtracking
@@ -168,4 +171,8 @@ DSA Problem of LeetCode
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
