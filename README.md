@@ -52,6 +52,7 @@ DSA Problem of LeetCode
 | [1394-find-lucky-integer-in-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 ## Binary Search
@@ -114,6 +115,7 @@ DSA Problem of LeetCode
 | [1021-remove-outermost-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1189-maximum-number-of-balloons](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -192,6 +194,7 @@ DSA Problem of LeetCode
 | [1189-maximum-number-of-balloons](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 | [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
