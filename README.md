@@ -21,6 +21,7 @@ DSA Problem of LeetCode
 | [0540-single-element-in-a-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mohdrashid1422/DSA-/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0860-lemonade-change) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -65,6 +66,7 @@ DSA Problem of LeetCode
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0162-find-peak-element) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
