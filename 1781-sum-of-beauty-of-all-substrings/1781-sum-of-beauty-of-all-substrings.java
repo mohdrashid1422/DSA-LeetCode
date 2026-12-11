@@ -24,7 +24,7 @@ class Solution {
         }
         return max-min;
 
-        // TC = O(n^3)
+        // TC = O(n^2)
         // SC = O(1)
     }
 }
