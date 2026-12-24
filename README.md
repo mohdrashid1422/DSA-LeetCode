@@ -116,6 +116,7 @@ DSA Problem of LeetCode
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
@@ -130,6 +131,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0509-fibonacci-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
@@ -139,6 +141,7 @@ DSA Problem of LeetCode
 | [0040-combination-sum-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0216-combination-sum-iii) |
 ## Bracket Sequences
 |  |
