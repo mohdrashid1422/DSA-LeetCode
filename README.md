@@ -16,6 +16,7 @@ DSA Problem of LeetCode
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0162-find-peak-element) |
+| [0216-combination-sum-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0216-combination-sum-iii) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -138,6 +139,7 @@ DSA Problem of LeetCode
 | [0040-combination-sum-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0216-combination-sum-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
