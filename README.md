@@ -84,6 +84,7 @@ DSA Problem of LeetCode
 | [0050-powx-n](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0507-perfect-number) |
@@ -213,4 +214,8 @@ DSA Problem of LeetCode
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 | [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
