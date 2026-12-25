@@ -95,6 +95,7 @@ DSA Problem of LeetCode
 | [1323-maximum-69-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1323-maximum-69-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
+| [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 ## Recursion
 |  |
 | ------- |
