@@ -16,6 +16,7 @@ DSA Problem of LeetCode
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0162-find-peak-element) |
+| [0189-rotate-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0216-combination-sum-iii) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
@@ -83,6 +84,7 @@ DSA Problem of LeetCode
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
@@ -107,6 +109,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0680-valid-palindrome-ii) |
