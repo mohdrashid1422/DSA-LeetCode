@@ -37,6 +37,7 @@ DSA Problem of LeetCode
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
 ## Prefix Sum
 |  |
@@ -186,6 +187,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Simulation
 |  |
 | ------- |
