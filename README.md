@@ -32,6 +32,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1590-make-sum-divisible-by-p](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohdrashid1422/DSA-/tree/master/1991-find-the-middle-index-in-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -103,6 +104,7 @@ DSA Problem of LeetCode
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1323-maximum-69-number) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
