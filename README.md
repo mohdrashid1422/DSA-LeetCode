@@ -36,6 +36,7 @@ DSA Problem of LeetCode
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
@@ -99,6 +100,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
