@@ -36,6 +36,7 @@ DSA Problem of LeetCode
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
+| [3678-smallest-absent-positive-greater-than-average](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
@@ -63,6 +64,7 @@ DSA Problem of LeetCode
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [3678-smallest-absent-positive-greater-than-average](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 ## Binary Search
 |  |
