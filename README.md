@@ -36,6 +36,7 @@ DSA Problem of LeetCode
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
+| [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
@@ -64,6 +65,7 @@ DSA Problem of LeetCode
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 ## Binary Search
@@ -102,6 +104,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
+| [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Recursion
@@ -225,6 +228,7 @@ DSA Problem of LeetCode
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
+| [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
 | [3978-unique-middle-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3978-unique-middle-element) |
 ## Brainteaser
