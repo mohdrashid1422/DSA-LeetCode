@@ -98,6 +98,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
+| [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -131,6 +132,7 @@ DSA Problem of LeetCode
 | [1189-maximum-number-of-balloons](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -190,6 +192,7 @@ DSA Problem of LeetCode
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
+| [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
