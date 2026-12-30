@@ -123,6 +123,7 @@ DSA Problem of LeetCode
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
+| [3908-valid-digit-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3908-valid-digit-number) |
 ## Recursion
 |  |
 | ------- |
