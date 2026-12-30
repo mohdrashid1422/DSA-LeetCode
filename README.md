@@ -107,6 +107,7 @@ DSA Problem of LeetCode
 | [1323-maximum-69-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
@@ -210,6 +211,7 @@ DSA Problem of LeetCode
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
+| [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
