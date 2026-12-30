@@ -105,6 +105,7 @@ DSA Problem of LeetCode
 | [0728-self-dividing-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
@@ -177,6 +178,7 @@ DSA Problem of LeetCode
 | [0078-subsets](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0090-subsets-ii) |
 | [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Greedy
 |  |
 | ------- |
