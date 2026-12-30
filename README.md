@@ -36,6 +36,7 @@ DSA Problem of LeetCode
 | [1991-find-the-middle-index-in-array](https://github.com/mohdrashid1422/DSA-/tree/master/1991-find-the-middle-index-in-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3467-transform-array-by-parity](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
@@ -111,6 +112,7 @@ DSA Problem of LeetCode
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
