@@ -110,6 +110,7 @@ DSA Problem of LeetCode
 | [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
@@ -217,6 +218,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
 ## Memoization
 |  |
 | ------- |
