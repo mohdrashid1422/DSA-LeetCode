@@ -57,6 +57,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0389-find-the-difference](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0389-find-the-difference) |
 | [0525-contiguous-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mohdrashid1422/DSA-/tree/master/0560-subarray-sum-equals-k) |
@@ -93,6 +94,7 @@ DSA Problem of LeetCode
 | [0050-powx-n](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
@@ -123,6 +125,7 @@ DSA Problem of LeetCode
 | [0005-longest-palindromic-substring](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0680-valid-palindrome-ii) |
@@ -239,4 +242,8 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
