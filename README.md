@@ -121,6 +121,7 @@ DSA Problem of LeetCode
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2652-sum-multiples](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
