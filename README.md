@@ -112,6 +112,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2169-count-operations-to-obtain-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
@@ -222,6 +223,7 @@ DSA Problem of LeetCode
 | [0412-fizz-buzz](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0415-add-strings) |
 | [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
+| [2169-count-operations-to-obtain-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
