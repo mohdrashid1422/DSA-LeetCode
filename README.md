@@ -133,6 +133,7 @@ DSA Problem of LeetCode
 | [3783-mirror-distance-of-an-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3908-valid-digit-number) |
+| [3959-check-good-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3959-check-good-integer) |
 ## Recursion
 |  |
 | ------- |
@@ -235,6 +236,7 @@ DSA Problem of LeetCode
 | [2169-count-operations-to-obtain-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
 | ------- |
