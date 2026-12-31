@@ -130,6 +130,7 @@ DSA Problem of LeetCode
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3783-mirror-distance-of-an-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3908-valid-digit-number) |
 ## Recursion
