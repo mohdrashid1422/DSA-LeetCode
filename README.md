@@ -116,6 +116,7 @@ DSA Problem of LeetCode
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -216,6 +217,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Simulation
 |  |
@@ -232,6 +234,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Memoization
 |  |
 | ------- |
@@ -269,4 +272,12 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
