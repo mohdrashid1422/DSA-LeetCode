@@ -74,6 +74,7 @@ DSA Problem of LeetCode
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3678-smallest-absent-positive-greater-than-average) |
 | [3866-first-unique-even-element](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3866-first-unique-even-element) |
+| [3945-digit-frequency-score](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
 | ------- |
@@ -133,6 +134,7 @@ DSA Problem of LeetCode
 | [3783-mirror-distance-of-an-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
 | [3894-traffic-signal-color](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3908-valid-digit-number) |
+| [3945-digit-frequency-score](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3959-check-good-integer) |
 ## Recursion
 |  |
