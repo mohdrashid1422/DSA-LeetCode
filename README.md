@@ -125,6 +125,7 @@ DSA Problem of LeetCode
 | [2652-sum-multiples](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2652-sum-multiples) |
 | [3099-harshad-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3099-harshad-number) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3663-find-the-least-frequent-digit](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3663-find-the-least-frequent-digit) |
@@ -221,6 +222,7 @@ DSA Problem of LeetCode
 | ------- |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Simulation
 |  |
