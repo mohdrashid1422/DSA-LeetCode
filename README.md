@@ -33,6 +33,7 @@ DSA Problem of LeetCode
 | [1590-make-sum-divisible-by-p](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1590-make-sum-divisible-by-p) |
 | [1748-sum-of-unique-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mohdrashid1422/DSA-/tree/master/1991-find-the-middle-index-in-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -116,6 +117,7 @@ DSA Problem of LeetCode
 | [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
@@ -248,6 +250,7 @@ DSA Problem of LeetCode
 | ------- |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
 | [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Memoization
@@ -291,10 +294,12 @@ DSA Problem of LeetCode
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Game Theory
 |  |
