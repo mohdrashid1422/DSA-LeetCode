@@ -107,6 +107,7 @@ DSA Problem of LeetCode
 | [0509-fibonacci-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0728-self-dividing-numbers) |
+| [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1323-maximum-69-number) |
@@ -178,6 +179,7 @@ DSA Problem of LeetCode
 | [0022-generate-parentheses](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0022-generate-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0509-fibonacci-number](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
 ## Backtracking
 |  |
 | ------- |
@@ -274,6 +276,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0319-bulb-switcher) |
+| [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -290,4 +293,12 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
