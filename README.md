@@ -115,6 +115,7 @@ DSA Problem of LeetCode
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1688-count-of-matches-in-tournament](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
 | [2169-count-operations-to-obtain-zero](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2235-add-two-integers) |
@@ -226,6 +227,7 @@ DSA Problem of LeetCode
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
 | [2094-finding-3-digit-even-numbers](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -245,6 +247,7 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/0258-add-digits) |
+| [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Memoization
@@ -301,4 +304,12 @@ DSA Problem of LeetCode
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1025-divisor-game) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/mohdrashid1422/DSA-LeetCode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
